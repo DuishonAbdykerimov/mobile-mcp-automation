@@ -1,0 +1,22 @@
+{
+  "name": "mobile-mcp-automation",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "mobilewright test",
+    "test:android": "mobilewright test --config mobilewright.config.ts --project=android",
+    "test:ios": "mobilewright test --config mobilewright.config.ts --project=ios",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@mobilewright/test": "^1.4.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "mobilewright": "^1.4.0",
+    "typescript": "^7.1.2"
+  }
+}
